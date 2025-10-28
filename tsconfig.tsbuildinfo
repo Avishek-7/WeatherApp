@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/apikeydialog.tsx","./src/components/icons.tsx","./src/components/searchform.tsx","./src/components/weathercard.tsx","./src/lib/api.ts","./src/lib/types.ts","./src/lib/utils.test.ts","./src/lib/utils.ts"],"version":"5.9.3"}
