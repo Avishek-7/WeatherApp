@@ -2,6 +2,10 @@
 
 A simple, responsive weather app. Enter a city to fetch its current weather using the OpenWeatherMap API.
 
+## Screenshot
+
+![Weather App Screenshot](docs/Screenshot%202025-12-30%20at%209.47.39%20PM.png)
+
 ## Features
 
 - City input, submit button, and loading state
